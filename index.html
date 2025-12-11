@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+      
+        let gatti = 44;
+        let gatti_fila = 6;
+
+        let file_risultanti = Math.floor(gatti / gatti_fila);
+
+        let gatti_rimasti = gatti % gatti_fila;
+
+        console.log(gatti_rimasti);
+        
+
+        let gatti_mancanti = gatti_fila - gatti_rimasti;
+
+        console.log(`ci sono ${file_risultanti} file di gatti e ne mancano ${gatti_mancanti} per una nuova fila, con un avanzo di ${gatti_rimasti}`);
+        
+
+
+        
+
+
+    </script>
+</body>
+</html>
